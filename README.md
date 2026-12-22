@@ -1,16 +1,27 @@
-## Hi there 👋
+# Houdeyfa Chouchouh
 
-<!--
-**Houdychou/Houdychou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en B2 cybersécurité à Oteria Cyber School, après deux années de formation en développement web et web mobile à Eden School Paris.
 
-Here are some ideas to get you started:
+Je recherche une alternance en cybersécurité à partir de septembre 2027 en Île-de-France.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Rythme : 3 semaines en entreprise / 1 semaine à l'école.
+
+## Projets cybersécurité
+
+| Projet | Description |
+|---|---|
+| [Mini-SOC Wazuh](https://github.com/Houdychou/mini-soc-wazuh) | Supervision de sécurité, analyse d'événements Windows et surveillance de l'intégrité des fichiers. |
+| [LogAI](https://github.com/Houdychou/LogAI) | Analyse de logs Windows, détection par règles et comparaison de modèles LLM. |
+| [Outil de veille cybersécurité](https://github.com/Houdychou/outil-veille-cyber) | Centralisation des publications du CERT-FR et de BleepingComputer. |
+
+## Compétences techniques
+
+- Cybersécurité : Wazuh, SIEM, analyse de logs, veille cyber.
+- Systèmes et réseaux : Windows, Linux (bases), TCP/IP, DNS, VMware, GNS3.
+- Développement : Python, Flask, JavaScript, Next.js, PHP, SQL, API REST.
+
+## Domaines d'intérêt
+
+- Analyse SOC et supervision de sécurité
+- Détection et analyse d'événements
+- Sécurité des systèmes et réseaux
